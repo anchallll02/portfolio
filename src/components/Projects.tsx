@@ -17,8 +17,8 @@ const projects: Project[] = [
     description:
       "A cybersecurity-focused web platform showcasing security tools, awareness content and a clean modern interface. Built with a focus on responsive design and accessibility.",
     tags: ["React", "Tailwind CSS", "Vite", "Security"],
-    liveLinks: [{ label: "Live Site", url: "https://codevirus-security.vercel.app" }],
-    repoLinks: [{ label: "GitHub", url: "https://github.com/anchallll02/CodevirusSecuritys.git" }],
+    liveLinks: [{ label: "Live Site", url: "https://codevirus-security-main.vercel.app" }],
+    repoLinks: [{ label: "GitHub", url: "https://github.com/anchallll02/CodevirusSecurity_main.git" }],
     accent: "from-indigo-400 to-fuchsia-400",
   },
   {
@@ -81,7 +81,7 @@ const Projects = () => {
                     {p.tags.map((t) => (
                       <span
                         key={t}
-                        className="px-3 py-1 text-[11px] font-mono tracking-wider rounded-full bg-white/5 border border-white/10 text-foreground/70"
+                        className="px-3 py-1 text-[11px] font-mono tracking-wider rounded-full bg-muted border border-border text-muted-foreground"
                       >
                         {t}
                       </span>
@@ -89,7 +89,7 @@ const Projects = () => {
                   </div>
                 </div>
 
-                <div className="lg:col-span-4 flex flex-col gap-3 lg:border-l lg:border-white/5 lg:pl-8">
+                <div className="lg:col-span-4 flex flex-col gap-3 lg:border-l lg:border-border lg:pl-8">
                   <div className="font-mono text-[10px] tracking-[0.2em] text-muted-foreground uppercase mb-1">
                     Links
                   </div>
@@ -116,7 +116,7 @@ const Projects = () => {
                       href={r.url}
                       target="_blank"
                       rel="noreferrer noopener"
-                      className="group/link flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all"
+                      className="group/link flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-muted border border-border hover:bg-muted/70 hover:border-foreground/20 transition-all"
                     >
                       <span className="flex items-center gap-2 text-sm font-medium">
                         <Github className="size-3.5" />

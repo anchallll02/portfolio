@@ -23,8 +23,8 @@ const Navbar = () => {
   return (
     <nav className="fixed top-4 left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] max-w-5xl px-2 z-50">
       <div
-        className={`flex items-center justify-between px-5 py-3 rounded-2xl border border-white/10 transition-all ${
-          scrolled ? "bg-obsidian-soft/80 backdrop-blur-2xl shadow-elevated" : "bg-obsidian-soft/50 backdrop-blur-xl"
+        className={`flex items-center justify-between px-5 py-3 rounded-2xl border border-border transition-all ${
+          scrolled ? "bg-card/90 backdrop-blur-2xl shadow-elevated" : "bg-card/70 backdrop-blur-xl shadow-soft"
         }`}
       >
         <a href="#home" className="flex items-center gap-2 group">
@@ -49,7 +49,7 @@ const Navbar = () => {
           </Button>
           <button
             onClick={() => setOpen((v) => !v)}
-            className="md:hidden size-9 grid place-items-center rounded-lg border border-white/10 bg-white/5"
+            className="md:hidden size-9 grid place-items-center rounded-lg border border-border bg-muted"
             aria-label="Toggle menu"
           >
             {open ? <X className="size-4" /> : <Menu className="size-4" />}
