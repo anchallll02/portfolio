@@ -6,56 +6,56 @@
 
 @layer base {
   :root {
-    /* Iridescent OS — dark obsidian core with iris/fuchsia/cyan accents */
-    --background: 0 0% 1.2%;
-    --foreground: 210 40% 98%;
+    /* Iridescent OS — Light professional theme with iris/violet accents */
+    --background: 220 30% 98%;
+    --foreground: 232 25% 12%;
 
-    --card: 240 6% 5%;
-    --card-foreground: 210 40% 98%;
+    --card: 0 0% 100%;
+    --card-foreground: 232 25% 12%;
 
-    --popover: 240 6% 5%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 232 25% 12%;
 
-    --primary: 232 94% 82%;            /* iris #A5B4FC */
-    --primary-foreground: 240 10% 4%;
+    --primary: 235 70% 55%;            /* deep iris/indigo */
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 292 91% 80%;          /* fuchsia accent */
-    --secondary-foreground: 240 10% 4%;
+    --secondary: 280 65% 60%;          /* violet accent */
+    --secondary-foreground: 0 0% 100%;
 
-    --muted: 240 5% 12%;
-    --muted-foreground: 240 5% 64%;
+    --muted: 220 20% 94%;
+    --muted-foreground: 232 12% 42%;
 
-    --accent: 188 86% 70%;             /* cyan accent */
-    --accent-foreground: 240 10% 4%;
+    --accent: 195 80% 50%;             /* cyan accent */
+    --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 240 5% 14%;
-    --input: 240 5% 14%;
-    --ring: 232 94% 82%;
+    --border: 232 15% 88%;
+    --input: 232 15% 88%;
+    --ring: 235 70% 55%;
 
     --radius: 1rem;
 
     /* Surfaces */
-    --obsidian: 0 0% 1.2%;
-    --obsidian-soft: 240 8% 4%;
-    --frost: 210 40% 98%;
-    --iris: 232 94% 82%;
-    --fuchsia-soft: 292 91% 80%;
-    --cyan-soft: 188 86% 70%;
+    --obsidian: 220 30% 98%;
+    --obsidian-soft: 220 30% 96%;
+    --frost: 232 25% 12%;
+    --iris: 235 70% 55%;
+    --fuchsia-soft: 280 65% 60%;
+    --cyan-soft: 195 80% 50%;
 
     /* Gradients */
-    --gradient-iris: linear-gradient(135deg, hsl(232 94% 82%), hsl(292 91% 80%));
-    --gradient-text: linear-gradient(to right, hsl(232 94% 82%), hsl(0 0% 100%), hsl(292 91% 85%));
-    --gradient-glow-1: radial-gradient(circle at center, hsl(232 94% 65% / 0.18), transparent 70%);
-    --gradient-glow-2: radial-gradient(circle at center, hsl(292 91% 70% / 0.14), transparent 70%);
-    --gradient-card: linear-gradient(135deg, hsl(240 6% 8% / 0.8), hsl(240 6% 5% / 0.6));
+    --gradient-iris: linear-gradient(135deg, hsl(235 70% 55%), hsl(280 65% 60%));
+    --gradient-text: linear-gradient(to right, hsl(235 70% 50%), hsl(260 60% 45%), hsl(280 65% 55%));
+    --gradient-glow-1: radial-gradient(circle at center, hsl(235 80% 65% / 0.18), transparent 70%);
+    --gradient-glow-2: radial-gradient(circle at center, hsl(280 70% 65% / 0.14), transparent 70%);
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 100% / 0.9), hsl(220 30% 98% / 0.7));
 
     /* Shadows */
-    --shadow-iris: 0 0 40px hsl(232 94% 70% / 0.35);
-    --shadow-soft: 0 8px 32px hsl(0 0% 0% / 0.5);
-    --shadow-elevated: 0 20px 60px hsl(0 0% 0% / 0.6);
+    --shadow-iris: 0 10px 40px hsl(235 70% 55% / 0.25);
+    --shadow-soft: 0 4px 20px hsl(232 25% 25% / 0.08);
+    --shadow-elevated: 0 20px 50px hsl(232 25% 25% / 0.12);
 
     /* Transitions */
     --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
@@ -76,8 +76,8 @@
     @apply bg-background text-foreground antialiased;
     font-family: 'Outfit', system-ui, sans-serif;
     background-image:
-      radial-gradient(circle at 10% -10%, hsl(232 94% 65% / 0.12), transparent 50%),
-      radial-gradient(circle at 90% 110%, hsl(292 91% 70% / 0.10), transparent 50%);
+      radial-gradient(circle at 10% -10%, hsl(235 80% 65% / 0.10), transparent 50%),
+      radial-gradient(circle at 90% 110%, hsl(280 70% 70% / 0.08), transparent 50%);
     background-attachment: fixed;
   }
 
@@ -109,12 +109,12 @@
   }
 
   .glass-panel {
-    @apply bg-card/60 backdrop-blur-xl border border-white/10 rounded-2xl;
+    @apply bg-card/70 backdrop-blur-xl border border-border rounded-2xl;
     box-shadow: var(--shadow-soft);
   }
 
   .glass-panel-strong {
-    @apply bg-card/80 backdrop-blur-2xl border border-white/15 rounded-2xl;
+    @apply bg-card/90 backdrop-blur-2xl border border-border rounded-2xl;
     box-shadow: var(--shadow-elevated);
   }
 

@@ -16,12 +16,12 @@ const Hero = () => {
         <div className="grid lg:grid-cols-12 gap-12 items-center">
           {/* Content */}
           <div className="lg:col-span-7 space-y-8 animate-fade-up">
-            <div className="inline-flex items-center gap-3 px-3 py-1 bg-white/5 border border-white/10 rounded-full">
+            <div className="inline-flex items-center gap-3 px-3 py-1 bg-card border border-border rounded-full shadow-soft">
               <span className="relative flex size-1.5">
-                <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping" />
-                <span className="relative inline-flex rounded-full size-1.5 bg-emerald-400" />
+                <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75 animate-ping" />
+                <span className="relative inline-flex rounded-full size-1.5 bg-emerald-500" />
               </span>
-              <span className="text-[10px] font-bold tracking-[0.22em] text-foreground/60 uppercase">
+              <span className="text-[10px] font-bold tracking-[0.22em] text-muted-foreground uppercase">
                 Available for Internships & Freelance
               </span>
             </div>
@@ -58,15 +58,15 @@ const Hero = () => {
 
             <div className="flex items-center gap-4 pt-2">
               <a href="https://github.com/anchallll02" target="_blank" rel="noreferrer"
-                className="size-10 grid place-items-center rounded-xl border border-white/10 bg-white/5 hover:border-primary/50 hover:text-primary transition-all">
+                className="size-10 grid place-items-center rounded-xl border border-border bg-card hover:border-primary/50 hover:text-primary transition-all">
                 <Github className="size-4" />
               </a>
-              <a href="https://www.linkedin.com" target="_blank" rel="noreferrer"
-                className="size-10 grid place-items-center rounded-xl border border-white/10 bg-white/5 hover:border-primary/50 hover:text-primary transition-all">
+              <a href="https://www.linkedin.com/in/anchal-maurya" target="_blank" rel="noreferrer"
+                className="size-10 grid place-items-center rounded-xl border border-border bg-card hover:border-primary/50 hover:text-primary transition-all">
                 <Linkedin className="size-4" />
               </a>
-              <a href="mailto:hello@example.com"
-                className="size-10 grid place-items-center rounded-xl border border-white/10 bg-white/5 hover:border-primary/50 hover:text-primary transition-all">
+              <a href="mailto:anchalmaurya0206@gmail.com"
+                className="size-10 grid place-items-center rounded-xl border border-border bg-card hover:border-primary/50 hover:text-primary transition-all">
                 <Mail className="size-4" />
               </a>
             </div>
@@ -76,7 +76,7 @@ const Hero = () => {
           <div className="lg:col-span-5 relative">
             <div className="relative aspect-square rounded-[2rem] p-px"
               style={{ background: "linear-gradient(135deg, hsl(var(--iris) / 0.5), transparent 40%, hsl(292 91% 80% / 0.4))" }}>
-              <div className="absolute inset-0 bg-obsidian-soft rounded-[2rem] overflow-hidden">
+              <div className="absolute inset-0 bg-card rounded-[2rem] overflow-hidden">
                 {/* Avatar / monogram */}
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="font-display font-bold text-[12rem] leading-none text-iris-gradient opacity-90 animate-float">
@@ -89,23 +89,23 @@ const Hero = () => {
                   style={{
                     backgroundSize: "32px 32px",
                     backgroundImage:
-                      "linear-gradient(to right, #fff 1px, transparent 1px), linear-gradient(to bottom, #fff 1px, transparent 1px)",
+                      "linear-gradient(to right, hsl(var(--foreground)) 1px, transparent 1px), linear-gradient(to bottom, hsl(var(--foreground)) 1px, transparent 1px)",
                   }} />
 
                 {/* OS Overlays */}
                 <div className="absolute inset-0 p-6 flex flex-col justify-between">
                   <div className="flex justify-between items-start">
-                    <div className="size-11 rounded-xl bg-white/5 border border-white/10 backdrop-blur-md grid place-items-center font-display font-bold text-sm">
+                    <div className="size-11 rounded-xl bg-card border border-border backdrop-blur-md grid place-items-center font-display font-bold text-sm shadow-soft">
                       AS
                     </div>
-                    <div className="px-3 py-1.5 bg-black/40 backdrop-blur-lg border border-white/10 rounded-lg">
+                    <div className="px-3 py-1.5 bg-card backdrop-blur-lg border border-border rounded-lg shadow-soft">
                       <div className="text-[8px] font-bold tracking-widest opacity-50 font-mono">STATUS</div>
-                      <div className="text-[10px] font-mono tabular-nums text-emerald-400">ONLINE</div>
+                      <div className="text-[10px] font-mono tabular-nums text-emerald-600">ONLINE</div>
                     </div>
                   </div>
 
                   <div className="space-y-3">
-                    <div className="p-4 bg-white/10 backdrop-blur-2xl border border-white/20 rounded-2xl">
+                    <div className="p-4 bg-card/90 backdrop-blur-2xl border border-border rounded-2xl shadow-soft">
                       <div className="flex items-center justify-between mb-3">
                         <div className="flex items-center gap-2">
                           <div className="size-1.5 rounded-full bg-primary" />
@@ -113,7 +113,7 @@ const Hero = () => {
                         </div>
                         <span className="text-[10px] font-mono opacity-60">82%</span>
                       </div>
-                      <div className="h-1.5 w-full bg-white/5 rounded-full overflow-hidden">
+                      <div className="h-1.5 w-full bg-muted rounded-full overflow-hidden">
                         <div className="h-full w-[82%] bg-gradient-iris rounded-full shadow-iris" />
                       </div>
                     </div>

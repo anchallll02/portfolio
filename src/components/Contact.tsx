@@ -19,7 +19,7 @@ const Contact = () => {
 
             <div className="flex flex-wrap gap-3 justify-center pt-4">
               <Button variant="iris" size="lg" asChild>
-                <a href="mailto:hello@example.com">
+                <a href="mailto:anchalmaurya0206@gmail.com">
                   <Mail className="size-4" />
                   EMAIL ME
                 </a>
@@ -32,26 +32,33 @@ const Contact = () => {
               </Button>
             </div>
 
-            <div className="flex items-center justify-center gap-3 pt-6">
+            <div className="flex items-center justify-center gap-3 pt-6 flex-wrap">
               <a
                 href="https://github.com/anchallll02"
                 target="_blank"
                 rel="noreferrer"
-                className="group flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 border border-white/10 hover:border-primary/40 transition-all"
+                className="group flex items-center gap-2 px-4 py-2 rounded-xl bg-muted border border-border hover:border-primary/40 transition-all"
               >
                 <Github className="size-4" />
                 <span className="text-sm">GitHub</span>
                 <ArrowUpRight className="size-3.5 opacity-50 group-hover:opacity-100 transition-opacity" />
               </a>
               <a
-                href="https://www.linkedin.com"
+                href="https://www.linkedin.com/in/anchal-maurya"
                 target="_blank"
                 rel="noreferrer"
-                className="group flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 border border-white/10 hover:border-primary/40 transition-all"
+                className="group flex items-center gap-2 px-4 py-2 rounded-xl bg-muted border border-border hover:border-primary/40 transition-all"
               >
                 <Linkedin className="size-4" />
                 <span className="text-sm">LinkedIn</span>
                 <ArrowUpRight className="size-3.5 opacity-50 group-hover:opacity-100 transition-opacity" />
+              </a>
+              <a
+                href="mailto:anchalmaurya0206@gmail.com"
+                className="group flex items-center gap-2 px-4 py-2 rounded-xl bg-muted border border-border hover:border-primary/40 transition-all"
+              >
+                <Mail className="size-4" />
+                <span className="text-sm">anchalmaurya0206@gmail.com</span>
               </a>
             </div>
           </div>
