@@ -18,8 +18,8 @@ const Hero = () => {
           <div className="lg:col-span-7 space-y-8 animate-fade-up">
             <div className="inline-flex items-center gap-3 px-3 py-1 bg-card border border-border rounded-full shadow-soft">
               <span className="relative flex size-1.5">
-                <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75 animate-ping" />
-                <span className="relative inline-flex rounded-full size-1.5 bg-emerald-500" />
+                <span className="absolute inline-flex h-full w-full rounded-full bg-primary opacity-75 animate-ping" />
+                <span className="relative inline-flex rounded-full size-1.5 bg-primary" />
               </span>
               <span className="text-[10px] font-bold tracking-[0.22em] text-muted-foreground uppercase">
                 Available for Internships & Freelance
@@ -100,7 +100,7 @@ const Hero = () => {
                     </div>
                     <div className="px-3 py-1.5 bg-card backdrop-blur-lg border border-border rounded-lg shadow-soft">
                       <div className="text-[8px] font-bold tracking-widest opacity-50 font-mono">STATUS</div>
-                      <div className="text-[10px] font-mono tabular-nums text-emerald-600">ONLINE</div>
+                      <div className="text-[10px] font-mono tabular-nums text-primary">ONLINE</div>
                     </div>
                   </div>
 
