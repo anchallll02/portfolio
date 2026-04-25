@@ -6,56 +6,56 @@
 
 @layer base {
   :root {
-    /* Iridescent OS — Light professional theme with iris/violet accents */
-    --background: 220 30% 98%;
-    --foreground: 232 25% 12%;
+    /* Ember OS — Dark professional theme with orange accent on near-black */
+    --background: 20 14% 6%;
+    --foreground: 30 20% 96%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 232 25% 12%;
+    --card: 20 14% 9%;
+    --card-foreground: 30 20% 96%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 232 25% 12%;
+    --popover: 20 14% 9%;
+    --popover-foreground: 30 20% 96%;
 
-    --primary: 235 70% 55%;            /* deep iris/indigo */
-    --primary-foreground: 0 0% 100%;
+    --primary: 22 95% 58%;             /* vivid orange */
+    --primary-foreground: 20 14% 6%;
 
-    --secondary: 280 65% 60%;          /* violet accent */
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 30 20% 96%;           /* white accent */
+    --secondary-foreground: 20 14% 6%;
 
-    --muted: 220 20% 94%;
-    --muted-foreground: 232 12% 42%;
+    --muted: 20 10% 14%;
+    --muted-foreground: 30 8% 65%;
 
-    --accent: 195 80% 50%;             /* cyan accent */
-    --accent-foreground: 0 0% 100%;
+    --accent: 30 90% 65%;              /* warm amber */
+    --accent-foreground: 20 14% 6%;
 
     --destructive: 0 75% 55%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 232 15% 88%;
-    --input: 232 15% 88%;
-    --ring: 235 70% 55%;
+    --border: 25 10% 18%;
+    --input: 25 10% 18%;
+    --ring: 22 95% 58%;
 
     --radius: 1rem;
 
     /* Surfaces */
-    --obsidian: 220 30% 98%;
-    --obsidian-soft: 220 30% 96%;
-    --frost: 232 25% 12%;
-    --iris: 235 70% 55%;
-    --fuchsia-soft: 280 65% 60%;
-    --cyan-soft: 195 80% 50%;
+    --obsidian: 20 14% 6%;
+    --obsidian-soft: 20 12% 10%;
+    --frost: 30 20% 96%;
+    --iris: 22 95% 58%;
+    --fuchsia-soft: 18 90% 60%;
+    --cyan-soft: 30 90% 65%;
 
     /* Gradients */
-    --gradient-iris: linear-gradient(135deg, hsl(235 70% 55%), hsl(280 65% 60%));
-    --gradient-text: linear-gradient(to right, hsl(235 70% 50%), hsl(260 60% 45%), hsl(280 65% 55%));
-    --gradient-glow-1: radial-gradient(circle at center, hsl(235 80% 65% / 0.18), transparent 70%);
-    --gradient-glow-2: radial-gradient(circle at center, hsl(280 70% 65% / 0.14), transparent 70%);
-    --gradient-card: linear-gradient(135deg, hsl(0 0% 100% / 0.9), hsl(220 30% 98% / 0.7));
+    --gradient-iris: linear-gradient(135deg, hsl(22 95% 58%), hsl(14 90% 55%));
+    --gradient-text: linear-gradient(to right, hsl(30 20% 98%), hsl(28 90% 70%), hsl(22 95% 60%));
+    --gradient-glow-1: radial-gradient(circle at center, hsl(22 95% 55% / 0.28), transparent 70%);
+    --gradient-glow-2: radial-gradient(circle at center, hsl(30 90% 60% / 0.18), transparent 70%);
+    --gradient-card: linear-gradient(135deg, hsl(20 14% 11% / 0.9), hsl(20 14% 8% / 0.7));
 
     /* Shadows */
-    --shadow-iris: 0 10px 40px hsl(235 70% 55% / 0.25);
-    --shadow-soft: 0 4px 20px hsl(232 25% 25% / 0.08);
-    --shadow-elevated: 0 20px 50px hsl(232 25% 25% / 0.12);
+    --shadow-iris: 0 10px 40px hsl(22 95% 55% / 0.35);
+    --shadow-soft: 0 4px 20px hsl(0 0% 0% / 0.45);
+    --shadow-elevated: 0 20px 50px hsl(0 0% 0% / 0.55);
 
     /* Transitions */
     --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
@@ -76,8 +76,8 @@
     @apply bg-background text-foreground antialiased;
     font-family: 'Outfit', system-ui, sans-serif;
     background-image:
-      radial-gradient(circle at 10% -10%, hsl(235 80% 65% / 0.10), transparent 50%),
-      radial-gradient(circle at 90% 110%, hsl(280 70% 70% / 0.08), transparent 50%);
+      radial-gradient(circle at 10% -10%, hsl(22 95% 55% / 0.18), transparent 50%),
+      radial-gradient(circle at 90% 110%, hsl(30 90% 60% / 0.12), transparent 50%);
     background-attachment: fixed;
   }
 
